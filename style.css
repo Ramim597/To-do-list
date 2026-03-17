@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #89D4FF,#76D2DB);
+}
+
+.container {
+    padding: 100px;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.input-field {
+    padding: 12px;
+    background-color: #fff;
+    border-radius: 12px;
+    width: 100%;
+}
+
+.input-field input {
+    border: none;
+    outline: none;
+    color: #262626;
+}
+
+h1 img {
+    height: 40px;
+    width: 40px;
+}
+
+.input-field button {
+    padding: 8px 25px;
+    border: none;
+    border-radius: 15px;
+    outline: none;
+    color: #fff;
+    cursor: pointer;
+    background-color: orange;
+    right: -20px;
+}
+
+ul {
+    list-style: none;
+    margin-top: 13px;
+}
+
+ul li {
+    text-decoration: none;
+    color: #040202;
+    padding: 12px 8px 12px 40px;
+    font-size: 20px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    user-select: none;
+    cursor: pointer;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+ul li::before {
+    content: '';
+    height: 20px;
+    width: 20px;
+    position: absolute;
+    top: 12px;
+    border-radius: 50%;
+    left: 8px;
+    user-select: none;
+    cursor: pointer;
+    font-size: 20px;
+    background-image: url(unchecked.png);
+    background-size: cover;
+}
+
+ul li.cheked {
+    text-decoration: line-through;
+    color: #5d5959;
+}
+
+ul li.cheked::before {
+    background-image: url(checked.png);
+}
+
+ul li span {
+    position: absolute;
+    right: 0px;
+    width: 40px;
+    height: 40px;
+    text-align: center;
+    font-size: 30px;
+    color: #280f0f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+ul li span:hover {
+    background-color: #f3f3f3;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+
+
